@@ -1379,7 +1379,7 @@ def enhance(
                             console.print(
                                 f"[dim]Could not auto-detect agent directory: {e}[/dim]"
                             )
-                        pass  # Fall back to default
+                        # Fall back to default
 
         # Interactive agent directory selection if not provided via CLI and not auto-approved
         if not agent_directory and not auto_approve:
