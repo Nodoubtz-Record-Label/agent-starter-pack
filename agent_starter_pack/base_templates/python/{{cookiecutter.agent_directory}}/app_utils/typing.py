@@ -12,8 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-{%- if cookiecutter.is_adk %}
-{%- if cookiecutter.deployment_target == 'cloud_run' %}
+# {%- if cookiecutter.is_adk %}
+# {%- if cookiecutter.deployment_target == 'cloud_run' %}
 import uuid
 from typing import (
     Literal,
@@ -25,7 +25,7 @@ from pydantic import (
     BaseModel,
     Field,
 )
-{%- else %}
+# {%- else %}
 import uuid
 from typing import (
     Literal,
@@ -35,8 +35,8 @@ from pydantic import (
     BaseModel,
     Field,
 )
-{%- endif %}
-{%- else %}
+# {%- endif %}
+# {%- else %}
 import json
 import uuid
 from typing import (
