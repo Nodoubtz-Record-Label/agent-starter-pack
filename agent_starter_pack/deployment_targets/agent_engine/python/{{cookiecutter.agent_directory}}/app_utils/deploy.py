@@ -27,20 +27,20 @@ import vertexai
 from google.cloud import resourcemanager_v3
 from google.iam.v1 import iam_policy_pb2, policy_pb2
 from vertexai._genai import _agent_engines_utils
-{%- if cookiecutter.is_adk_live %}
+{#- if cookiecutter.is_adk_live #}
 from vertexai._genai.types import (
     AgentEngine,
     AgentEngineConfig,
     AgentServerMode,
     IdentityType,
 )
-{%- else %}
+{#- else #}
 from vertexai._genai.types import AgentEngine, AgentEngineConfig, IdentityType
-{%- endif %}
-{%- if cookiecutter.is_adk_live %}
+{#- endif #}
+{#- if cookiecutter.is_adk_live #}
 
-from {{cookiecutter.agent_directory}}.app_utils.gcs import create_bucket_if_not_exists
-{%- endif %}
+from agent_directory_placeholder.app_utils.gcs import create_bucket_if_not_exists
+{#- endif #}
 
 # Suppress google-cloud-storage version compatibility warning
 warnings.filterwarnings(
