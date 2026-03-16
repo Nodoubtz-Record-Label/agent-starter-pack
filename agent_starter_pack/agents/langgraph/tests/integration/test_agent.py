@@ -12,7 +12,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-from {{cookiecutter.agent_directory}}.agent import root_agent as agent
+import importlib
+import os
+
+_agent_directory = os.getenv("AGENT_DIRECTORY", "agent")
+_agent_module = importlib.import_module(f"{_agent_directory}.agent")
+agent = _agent_module.root_agent
 
 
 def test_agent_stream() -> None:
